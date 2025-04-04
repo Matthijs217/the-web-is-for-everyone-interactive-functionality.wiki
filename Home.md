@@ -23,5 +23,5 @@
 | Ik snap wat het async keyword doet in JavaScript code |1|
 | Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON |1|
 | Ik begrijp het verschil tussen client-side [JavaScript](https://github.com/Matthijs217/the-web-is-for-everyone-interactive-functionality/blob/main/public/script.js) en server-side JavaScript en wanneer ik welke het handigst in kan zetten |2|
-| Ik kan formulierdata die is ge-POST [opslaan](https://github.com/Matthijs217/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L73-L92) in een variabele op de server en gebruiken bij het renderen van een pagina |2|
+| Ik kan formulierdata die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina |1|
 | Ik kan formulierdata die is ge-POST door middel van een [POST](https://github.com/Matthijs217/the-web-is-for-everyone-interactive-functionality/blob/main/server.js#L73-L92) of PATCH HTTP request opslaan in de REST API |3|
